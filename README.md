@@ -1,4 +1,4 @@
-# 🌈 ColorTube
+ColorTube
 
 **A screen-reactive RGB lighting system that brings your display's colors beyond the screen.**
 
