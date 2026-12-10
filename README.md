@@ -6,7 +6,7 @@ ColorTube is a project aimed at developing an affordable, customizable RGB tube 
 
 The goal is to capture screen colors, process them into representative RGB values, and eventually transmit those values to an LED controller for real-time lighting synchronization.
 
-## 🚀 Project Vision
+##  Project Vision
 
 Imagine watching a movie, playing a game, or working on your laptop while your RGB tube light dynamically reflects the colors on your screen.
 
