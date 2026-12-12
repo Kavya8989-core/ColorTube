@@ -18,7 +18,7 @@ ColorTube aims to make that experience possible through:
 - Wireless communication with an LED controller.
 - Customizable lighting behavior.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Technology | Purpose |
 |---|---|
