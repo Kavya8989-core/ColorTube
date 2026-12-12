@@ -30,7 +30,7 @@ ColorTube aims to make that experience possible through:
 | C++ | ESP32 firmware (planned) |
 | UDP | Wireless communication (planned) |
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 ColorTube/
