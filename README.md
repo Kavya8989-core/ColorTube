@@ -43,7 +43,7 @@ ColorTube/
 └── README.md
 ```
 
-## ⚙️ Current Progress
+## Current Progress
 
 - [x] Python development environment setup.
 - [x] Screen capture using MSS.
